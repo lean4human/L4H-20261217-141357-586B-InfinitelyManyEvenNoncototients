@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-141357-586B-InfinitelyManyEvenNoncototients",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f0b72321a87a50421774fed9cf16e2012e666c5a4678cefee6d5af29def81d07",
+      "source": {
+        "revision": "241503226d4082dea9ec806534adc307b7b035f3",
+        "path": "README.md",
+        "sha256": "a6baa7af828be11f6f20dccfdad0a34a4f6a0de7b32a09eb5128dacf8baac8a3",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section III, printed p. 201 (PDF p. 5), the sentence on even numbers outside the image of the totient difference.",
+        "prior_credit": "Paul Erdős posed the question about even noncototients in Section III of his 1974 paper. Flammenkamp and Luca credit J. Browkin and A. Schinzel with the first resolution, in Colloquium Mathematicum 68 (1995), pp. 55–58, using the family based on 509203. Flammenkamp and Luca give a general criterion and prove that this family and six further families consist of noncototients in their 2000 Theorem on p. 37 and its proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\varphi$ be Euler’s totient function. A positive integer $k$ is a noncototient if no positive integer $n$ satisfies $n-\\varphi(n)=k$. Prove that there are infinitely many positive even noncototients.",
+          "title": "Infinitely many positive even noncototients",
+          "value": "The declaration fixes the exact infinitude claim for positive even integers omitted by the totient difference on positive inputs. The published family based on 509203 supplies witnesses for a future Lean proof."
+        },
+        "zh": {
+          "statement": "设 $\\varphi$ 为欧拉函数。若不存在满足 $n-\\varphi(n)=k$ 的正整数 $n$，则称正整数 $k$ 为非余欧拉数。证明正偶数中有无穷多个非余欧拉数。",
+          "title": "正偶数中有无穷多个非余欧拉数",
+          "value": "该声明固定原问的量词与取值范围，即正整数上的欧拉函数差值遗漏无穷多个正偶数。文献中以 509203 为基数的数列可为 Lean 证明提供见证。"
+        }
+      }
+    }
+  }
 }
